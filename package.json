@@ -1,0 +1,13 @@
+{
+  "name": "candeco",
+  "version": "1.0.0",
+  "private": true,
+  "description": "珠海可道 CAN DESIGN 单页官网",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
